@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# local previews and original logo files
+preview-*.png
+Hedrasync logo.png
+Sokovialabs logo.png
+
+# old Hedrasync build leftovers
+hedrasync/qazvosai/
+hedrasync/work/
+hedrasync/assets/*
+!hedrasync/assets/index-Cqn5C9ED.js
+!hedrasync/assets/index-BX7esB38.css
+
+# tooling
+node_modules/
+.vercel/

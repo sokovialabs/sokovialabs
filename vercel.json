@@ -1,0 +1,26 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/partners",
+      "destination": "/hedrasync",
+      "permanent": true
+    },
+    {
+      "source": "/qazvos",
+      "destination": "/hedrasync#product",
+      "permanent": true
+    },
+    {
+      "source": "/hedrasync/qazvosai",
+      "destination": "/hedrasync#product",
+      "permanent": true
+    },
+    {
+      "source": "/hedrasync/qazvosai/:path*",
+      "destination": "/hedrasync#product",
+      "permanent": true
+    }
+  ]
+}
