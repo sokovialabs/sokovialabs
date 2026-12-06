@@ -22,5 +22,25 @@
       "destination": "/hedrasync#product",
       "permanent": true
     }
+  ],
+  "headers": [
+    {
+      "source": "/assets/sokovialabs-mark.webp",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noimageindex"
+        }
+      ]
+    },
+    {
+      "source": "/assets/sokovialabs-mark.png",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noimageindex"
+        }
+      ]
+    }
   ]
 }
