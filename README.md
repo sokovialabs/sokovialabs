@@ -5,11 +5,8 @@ Static website for Sokovialabs. No build step: plain HTML, CSS and a little Java
 ## Pages
 - `index.html` Home, `company.html` Company, `vision.html` Vision, `about.html` About (Sokovialabs only)
 - `careers.html` Careers, `contact.html` Contact, `404.html` Not found
-- `hedrasync/` Partner section: the Hedrasync website, with Qazvos AI as a section (sokovialabs.in/hedrasync)
-- `partners.html`, `hedrasync.html`, `qazvos.html` only redirect old links
-
-The `hedrasync/` folder is a build of the Hedrasync.com project. To update it, rebuild from that project
-(one page, relative paths) and replace the folder.
+- Partners links go straight to https://www.hedrasync.com/ (no partner code is hosted here)
+- `partners.html`, `hedrasync.html`, `qazvos.html` and the `vercel.json` redirects send old links (/hedrasync, /hedrasync/*, /partners, /qazvos) there
 
 ## Preview locally
     python3 -m http.server 8000

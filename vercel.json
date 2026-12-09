@@ -3,23 +3,23 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/hedrasync",
+      "destination": "https://www.hedrasync.com/",
+      "permanent": true
+    },
+    {
+      "source": "/hedrasync/:path*",
+      "destination": "https://www.hedrasync.com/",
+      "permanent": true
+    },
+    {
       "source": "/partners",
-      "destination": "/hedrasync",
+      "destination": "https://www.hedrasync.com/",
       "permanent": true
     },
     {
       "source": "/qazvos",
-      "destination": "/hedrasync#product",
-      "permanent": true
-    },
-    {
-      "source": "/hedrasync/qazvosai",
-      "destination": "/hedrasync#product",
-      "permanent": true
-    },
-    {
-      "source": "/hedrasync/qazvosai/:path*",
-      "destination": "/hedrasync#product",
+      "destination": "https://www.hedrasync.com/",
       "permanent": true
     }
   ],
