@@ -43,6 +43,7 @@ h1,h2,h3,h4{font-family:var(--hd);font-weight:var(--hw);letter-spacing:var(--hls
 .nav a.btn{color:var(--on-p);opacity:1}.nav a.btn:hover{color:var(--on-p)}
 .hcall{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--hink);font-size:14px;line-height:1.2}
 .hcall span{display:block;font-size:12px;opacity:.6}
+.hcall>span:last-child,.nav a,.nav .btn{white-space:nowrap}
 .hcall b{font-weight:600}
 .hcall .ib{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--tint);color:var(--p)}
 .hcall .ib .i{width:18px;height:18px}
@@ -99,7 +100,7 @@ section.s{padding:clamp(72px,9vw,124px) 0}
 .about .pics{position:relative}
 .about .pics img{width:100%;aspect-ratio:5/4.4;object-fit:cover;border-radius:var(--rl)}
 .about .pics img+img{position:absolute;width:46%;aspect-ratio:1;right:-18px;bottom:-34px;border:8px solid var(--bg);border-radius:var(--r)}
-.about h2{font-size:clamp(32px,4vw,52px);margin:14px 0 20px}
+.about h2{font-size:clamp(30px,3.4vw,48px);margin:14px 0 20px}
 .about p{color:var(--mut);margin:0 0 16px}
 .ticks{list-style:none;padding:0;margin:22px 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px}
 .ticks li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
@@ -247,7 +248,7 @@ td .t.h{background:var(--a);color:var(--on-a)}
 .faq p{margin:12px 0 0;color:var(--mut)}
 /* form */
 .fsec{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,80px);align-items:start}
-.fsec h2{font-size:clamp(32px,4vw,52px);margin:14px 0 18px}
+.fsec h2{font-size:clamp(30px,3.3vw,46px);margin:14px 0 18px}
 .fsec .side p{color:var(--mut)}
 .dark .fsec .side p{color:rgba(255,255,255,.72)}
 .clist{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:16px}
@@ -270,7 +271,7 @@ td .t.h{background:var(--a);color:var(--on-a)}
 /* contact */
 .contact{display:grid;grid-template-columns:1fr 1.4fr;gap:0;border-radius:var(--rl);overflow:hidden;border:1px solid var(--line);background:var(--sf)}
 .contact .b{padding:clamp(28px,4vw,52px)}
-.contact h2{font-size:clamp(30px,3.6vw,46px);margin:14px 0 8px}
+.contact h2{font-size:clamp(28px,2.8vw,40px);margin:14px 0 8px}
 .contact iframe{width:100%;height:100%;min-height:440px;border:0;display:block}
 .branches{display:grid;gap:14px;margin-top:26px}
 .br{border:1px solid var(--line);border-radius:var(--rs);padding:16px 18px}
@@ -291,7 +292,7 @@ td .t.h{background:var(--a);color:var(--on-a)}
 .feat .fp.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .feat .fp.duo img{aspect-ratio:3/4.3}
 .feat .fp.duo img:nth-child(2){margin-top:60px}
-.feat h2{font-size:clamp(32px,4.2vw,56px);margin:14px 0 20px}
+.feat h2{font-size:clamp(30px,3.4vw,48px);margin:14px 0 20px}
 .feat p{color:var(--mut)}
 .dark .feat p{color:rgba(255,255,255,.75)}
 .kv{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0 32px}
@@ -325,8 +326,9 @@ td .t.h{background:var(--a);color:var(--on-a)}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 html:not(.js) .rv{opacity:1;transform:none}
+@media (max-width:1380px){.hcall{display:none}}
 @media (max-width:1080px){
- .nav ul{gap:20px}.hcall{display:none}
+ .nav ul{gap:20px}
 }
 @media (max-width:960px){
  .nav{display:none}.mbtn{display:block}
@@ -393,6 +395,16 @@ html:not(.js) .rv{opacity:1;transform:none}
 .st .form,.st .contact,.st .cta{border-radius:2px}
 .st .q blockquote{font-family:var(--hd);font-size:22px;line-height:1.4}
 @media (max-width:960px){.st .stats .stat:nth-child(3){border-left:0}}
+
+.hero-split .grid h1{font-size:clamp(40px,4.8vw,74px);line-height:1.02}
+.hdr .wrap{gap:28px}.brand small{max-width:250px}
+h1,h2,h3{text-wrap:balance}
+.hero-split .hero-chips>div{background:var(--sf);border:1px solid var(--line);color:var(--ink);border-radius:var(--r);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 10px 30px -18px rgba(0,0,0,.25)}
+.hero-split .hero-chips>div .i{color:var(--p)}
+.fsec{align-items:start}
+.pd h3{min-height:2.7em}.pd .pr{margin-bottom:12px}.pd .btn{margin-top:auto}
+@media (max-width:560px){.pd .btn{font-size:12px;padding:11px 6px;letter-spacing:.02em}}
+@media (max-width:960px){.hero-split .grid h1{font-size:clamp(40px,8.4vw,64px)}}
 </style>
 </head>
 <body id="top" class="st st-premium">
